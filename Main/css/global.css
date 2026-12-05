@@ -1,0 +1,295 @@
+
+/* =================================
+   1. GOOGLE FONTS
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap');
+/* =================================
+   2. GLOBAL DESIGN VARIABLES
+================================= */
+
+:root {
+
+    /* COLORS */
+    --primary: #064E46;
+    --primary-hover: #043F39;
+    --primary-pressed: #032F2B;
+
+    --accent: #F4B942;
+    --accent-hover: #DFA52F;
+
+    --background: #F5FAF8;
+    --surface: #FFFFFF;
+    --surface-soft: #EAF2EE;
+
+    --heading: #172B27;
+    --text: #52645E;
+    --muted: #899891;
+
+    --border: #D7E5E0;
+
+    /* STATUS */
+    --success: #279B68;
+    --error: #DC4545;
+    --warning: #E9A23B;
+    --info: #3985C9;
+
+    /* TYPOGRAPHY */
+    --font-heading: 'DM Serif Display', serif;
+    --font-body: 'Manrope', sans-serif;
+
+    --text-xs: 13px;
+    --text-sm: 14px;
+    --text-base: 16px;
+    --text-lg: 18px;
+    --text-xl: 21px;
+    --text-2xl: 32px;
+    --text-3xl: 44px;
+    --text-hero: 56px;
+
+    /* SPACING */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+    --space-9: 80px;
+
+    /* RADIUS */
+    --radius-sm: 6px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+    --radius-2xl: 20px;
+    --radius-full: 999px;
+
+    /* SHADOWS */
+    --shadow-sm: 0 2px 8px rgba(23,43,39,0.05);
+    --shadow-md: 0 6px 20px rgba(23,43,39,0.08);
+    --shadow-lg: 0 12px 32px rgba(23,43,39,0.12);
+
+    /* LAYOUT */
+    --container-width: 1200px;
+    --navbar-height: 76px;
+}
+
+
+/* =================================
+   3. RESET
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background: var(--background);
+    color: var(--text);
+    font-size: var(--text-base);
+    line-height: 1.6;
+}
+
+
+/* =================================
+   4. TYPOGRAPHY
+================================= */
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    color: var(--heading);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 76px;
+}
+
+h2 {
+    font-size: 52px;
+}
+
+h3 {
+    font-size: 28px;
+}
+h4{
+    font-size: 22px;
+}
+p {
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =================================
+   5. GLOBAL CONTAINER
+================================= */
+
+.container {
+    width: min(100% - 48px, var(--container-width));
+    margin-inline: auto;
+}
+
+
+/* =================================
+   6. BUTTONS
+================================= */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px 24px;
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-secondary:hover {
+    background: var(--surface-soft);
+}
+
+.btn-accent {
+    background: var(--accent);
+    color: var(--heading);
+}
+
+.btn-accent:hover {
+    background: var(--accent-hover);
+}
+
+
+/* =================================
+   7. CARDS
+================================= */
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+
+/* =================================
+   8. FORM ELEMENTS
+================================= */
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+
+    color: var(--heading);
+    background: var(--surface);
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(6,78,70,0.10);
+}
+
+
+/* =================================
+   9. SECTION SPACING
+================================= */
+
+.section {
+    padding-block: var(--space-9);
+}
+
+.section-title {
+    margin-bottom: var(--space-5);
+}
+
+
+/* =================================
+   10. RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 46px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    .container {
+        width: min(100% - 32px, var(--container-width));
+    }
+
+    .section {
+        padding-block: 48px;
+    }
+
+}
+/* Layout */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex: 1;
+}
+
