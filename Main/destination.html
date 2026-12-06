@@ -1,11 +1,148 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampuTrip/destination</title>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/destination.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <!-- <link rel="stylesheet" href="css/responsive.css"> -->
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container">
+        <div class="logo">
+          <a href="home.html" class="logo-text">CampuTrip</a>
+          <p class="sub-logo">Explore Cambodia</p>
+        </div>
+        <nav class="nav-links">
+          <a href="home.html">Home</a>
+          <a href="destination.html" class="active">Destinations</a>
+          <a href="discover.html">Discover</a>
+          <a href="about.html">About us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a href="discover.html" class="explore-btn">Explore</a>
+        <!-- Mobile menu -->
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle" class="menu-icon"> ☰ </label>
+        <nav class="mobile-nav">
+          <a href="home.html">Home</a>
+          <a href="destination.html" class="active">Destinations</a>
+          <a href="discover.html">Discover</a>
+          <a href="about.html">About us</a>
+          <a href="contact.html">Contact</a>
+          <a href="discover.html" class="mobile-explore">Explore</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!-- hero-section -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <span class="hero-subtitle">KINGDOM OF WONDER DIRECTORY</span>
+                    <h1>Explore the Beauty of Cambodia</h1>
+                    <p>
+                    From the mystical ancient temples of Angkor to the tranquil
+                    islands of the south, discover the captivating provinces of
+                    the Kingdom of Wonder.
+                    </p>
+                </div>
+                <div class="hero-stat">
+                    <div class="stat">
+                        <strong>25</strong>
+                        <span class="stat-label">Provinces</span>
+                        <small>Rich in heritage</small>
+                    </div>
+                    <div class="stat">
+                        <strong>100+</strong>
+                        <span class="stat-label">Destinations</span>
+                        <small>Authentic experiences</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+            <!-- filter-section -->
+        <section class="filter-section">
+            <div class="filter-card">
+                <div class="filter-top">
+                    <input type="search" id="search" placeholder="Search for destinations...">
+                    <p class="result-count" id="resultCount">Showing 6 featured destinations in Cambodia</p>
+                </div>
+                <div class="category-filter" id="categoryFilter">
+                    <button class="category-btn active" data-category="all">All Destinations</button>
+                    <button class="category-btn" data-category="historical">Historical Places & Temples</button>
+                    <button class="category-btn" data-category="nature">Nature & Mountains</button>
+                    <button class="category-btn" data-category="beach">Beaches & Islands</button>
+                    <button class="category-btn" data-category="city">City & Cultural Experiences</button>
+                </div>
+            </div>
+        </section>
     
-</body>
+    </main>
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <!-- Footer brand -->
+          <div class="footer-brand">
+            <a href="home.html" class="logo-text">CampuTrip</a>
+            <p>Explore Cambodia</p>
+            <p>
+              CambodiaTrip is a travel discovery and recommendation directory
+              helping international tourists explore authentic destinations,
+              trusted local stays, transport, and tours across the Kingdom of
+              Wonder. Users contact businesses directly — no booking fees, no
+              commissions.
+            </p>
+          </div>
+          <!-- Footer links -->
+          <div class="footer-link">
+            <h3>Quick link</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="destination.html">Destination</a></li>
+              <li><a href="discover.html">Discover</a></li>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="discover.html">Explore</a></li>
+            </ul>
+          </div>
+          <!-- Popular -->
+          <div class="footer-popular">
+            <h3>Popular hubs</h3>
+            <ul>
+              <li><a href="#">Siem Reap</a></li>
+              <li><a href="#">Kampot</a></li>
+              <li><a href="#">Kep</a></li>
+              <li><a href="#">Koh Kong</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h3>Direct Contact & Notices</h3>
+            <p><strong>Tourist Police Hotline:</strong> <a>117</a></p>
+            <p><strong>Directory Support:</strong> <a>info@camputrip.com</a></p>
+            <div class="footer-notice">
+              <h4>Direct Business Directory Notice</h4>
+              <p>
+                CampuTrip is an informational recommendation directory. We do
+                not sell tickets or take bookings.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="footer-line"></div>
+        <div class="copyright">
+          <p>&copy; 2026 CampuTrip Discovery Platform. All right reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Settings</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
