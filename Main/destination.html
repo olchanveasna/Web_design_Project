@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CampuTrip/destination</title>
@@ -9,8 +9,8 @@
     <link rel="stylesheet" href="css/destination.css" />
     <link rel="stylesheet" href="css/footer.css" />
     <!-- <link rel="stylesheet" href="css/responsive.css"> -->
-  </head>
-  <body>
+</head>
+<body>
     <header class="navbar">
       <div class="container">
         <div class="logo">
@@ -69,19 +69,25 @@
         <section class="filter-section">
             <div class="filter-card">
                 <div class="filter-top">
-                    <input type="search" id="search" placeholder="Search for destinations...">
+                    <input type="search" id="searchInput" placeholder="Search for destinations...">
                     <p class="result-count" id="resultCount">Showing 6 featured destinations in Cambodia</p>
                 </div>
                 <div class="category-filter" id="categoryFilter">
-                    <button class="category-btn active" data-category="all">All Destinations</button>
-                    <button class="category-btn" data-category="historical">Historical Places & Temples</button>
-                    <button class="category-btn" data-category="nature">Nature & Mountains</button>
-                    <button class="category-btn" data-category="beach">Beaches & Islands</button>
-                    <button class="category-btn" data-category="city">City & Cultural Experiences</button>
+                  <button class="category-btn active" data-category="all">All Destinations</button>
+                  <button class="category-btn" data-category="historical">Historical Places & Temples</button>
+                  <button class="category-btn" data-category="nature">Nature & Mountains</button>
+                  <button class="category-btn" data-category="beach">Beaches & Islands</button>
+                  <button class="category-btn" data-category="city">City & Cultural Experiences</button>
                 </div>
             </div>
         </section>
-    
+      <!-- destination_card-section -->
+
+      <section class="destination-section">
+        <div class="destination-container" id="destGrid"></div>
+        <p class="empty-message" id="emptyMessage" hidden>No destinations match your search.</p>
+      </section>
+
     </main>
     <footer class="footer">
       <div class="footer-container">
@@ -132,7 +138,7 @@
               </p>
             </div>
           </div>
-        </div>
+        </div>  
         <div class="footer-line"></div>
         <div class="copyright">
           <p>&copy; 2026 CampuTrip Discovery Platform. All right reserved.</p>
@@ -144,5 +150,22 @@
         </div>
       </div>
     </footer>
-  </body>
+    <!-- SIDE PANEL -->
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="panel" id="panel" aria-hidden="true">
+      <div class="panel-top">
+        <span class="panel-category" id="panelCategory"></span>
+        <button class="panel-close" id="closeBtn" aria-label="Close panel">x</button>
+      </div>
+      <div class="panel-content" id="panelContent"></div>
+      <div class="panel-footer">
+        <a href="discover.html" class="btn btn-primary" id="panelLink"></a>
+        <button class="panel-dismiss" id="dismissBtn">Dismiss Panel</button>
+      </div>
+    </aside>
+
+  <script src="js/data.js"></script>
+  <script src="js/destination.js"></script>
+</body>
 </html>
