@@ -3,9 +3,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CambodiaTrip | Discover</title>
+
+    <!-- Keep the CSS files you already use for your project -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/discover.css">
 </head>
 <body>
-    
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="home.html" class="logo-text">CambodiaTrip</a>
+                <p class="sub-logo">Travel Discovery</p>
+            </div>
+
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="destination.html">Destinations</a>
+                <a href="discover.html" class="active">Discover</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="discover.html" class="explore-btn">Explore</a>
+
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            <nav class="mobile-nav">
+                <a href="home.html">Home</a>
+                <a href="destination.html">Destinations</a>
+                <a href="discover.html" class="active">Discover</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="discover.html" class="mobile-explore">Explore</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <p class="notice-bar"><strong>Curated Direct Directory:</strong> CambodiaTrip does not process bookings or payments. Contact businesses directly.</p>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-badge">INDEPENDENT TRAVEL CATALOG</span>
+                <h1>Discover <span>Cambodia</span></h1>
+                <p class="hero-description">Find recommended places, local guides, reliable transport, and family-run stays across the Kingdom of Wonder.</p>
+            </div>
+        </section>
+        <section class="filter-section">
+            <div class="filter-card">
+                <div class="discover-search">
+                    <input type="search" id="searchInput" placeholder="Search by name, keyword or service..." aria-label="Search">
+                    <select id="citySelect" aria-label="City">
+                        <option value="all">All Cities (Cambodia)</option>
+                        <option>Siem Reap</option>
+                        <option>Phnom Penh</option>
+                        <option>Kampot</option>
+                    </select>
+                    <button type="button" id="resetBtn" class="btn btn-secondary">Reset</button>
+                </div>
+                <div class="trending">
+                    <button type="button" class="category-btn active" data-category="all">All</button>
+                    <button type="button" class="category-btn" data-category="hotel">Hotels &amp; Stays</button>
+                    <button type="button" class="category-btn" data-category="moto">Motorbike Rental</button>
+                    <button type="button" class="category-btn" data-category="bus">Bus Transportation</button>
+                    <button type="button" class="category-btn" data-category="car">Car Rental</button>
+                    <button type="button" class="category-btn" data-category="dining">Restaurants &amp; Dining</button>
+                    <button type="button" class="category-btn" data-category="tour">Tour Guides</button>
+                </div>
+            </div>
+        </section>
+        <section class="business-section">
+            <div class="container">
+                <p class="result-line" id="resultCount" role="status"></p>
+                <div class="business-grid" id="grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <!-- Footer brand -->
+          <div class="footer-brand">
+            <a href="home.html" class="logo-text">CambodiaTrip</a>
+            <p>Explore Cambodia</p>
+            <p>
+              CambodiaTrip is a travel discovery and recommendation directory
+              helping international tourists explore authentic destinations,
+              trusted local stays, transport, and tours across the Kingdom of
+              Wonder. Users contact businesses directly — no booking fees, no
+              commissions.
+            </p>
+          </div>
+          <!-- Footer links -->
+          <div class="footer-link">
+            <h3>Quick link</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="destination.html">Destination</a></li>
+              <li><a href="discover.html">Discover</a></li>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="discover.html">Explore</a></li>
+            </ul>
+          </div>
+          <!-- Popular -->
+          <div class="footer-popular">
+            <h3>Popular hubs</h3>
+            <ul>
+              <li><a href="#">Siem Reap</a></li>
+              <li><a href="#">Kampot</a></li>
+              <li><a href="#">Kep</a></li>
+              <li><a href="#">Koh Kong</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h3>Direct Contact & Notices</h3>
+            <p><strong>Tourist Police Hotline:</strong> <a>117</a></p>
+            <p><strong>Directory Support:</strong> <a>info@camputrip.com</a></p>
+            <div class="footer-notice">
+              <h4>Direct Business Directory Notice</h4>
+              <p>
+                CambodiaTrip is an informational recommendation directory. We do
+                not sell tickets or take bookings.
+              </p>
+            </div>
+          </div>
+        </div>  
+        <div class="footer-line"></div>
+        <div class="copyright">
+          <p>&copy; 2026 CambodiaTrip Discovery Platform. All right reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Settings</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/discover.js"></script>
 </body>
 </html>
