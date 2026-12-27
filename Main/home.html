@@ -3,105 +3,399 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CampuTrip/home</title>
+    <title>CampuTrip | Explore Cambodia</title>
+
+    <!-- Keep the CSS files you already use for your project -->
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/navbar.css">
     <link rel="stylesheet" href="css/home.css">
     <link rel="stylesheet" href="css/footer.css">
-    <!-- <link rel="stylesheet" href="css/responsive.css"> -->
 </head>
 <body>
+
+    <!-- NAVBAR -->
     <header class="navbar">
         <div class="container">
             <div class="logo">
-                <a href="home.html" class="logo-text">CampuTrip</a>
-                <p class="sub-logo">Explore Cambodia</p>
+                <a href="home.html" class="logo-text">CambodiaTrip</a>
+                <p class="sub-logo">Travel Discovery</p>
             </div>
+
             <nav class="nav-links">
                 <a href="home.html" class="active">Home</a>
                 <a href="destination.html">Destinations</a>
                 <a href="discover.html">Discover</a>
-                <a href="about.html">About us</a>
+                <a href="about.html">About Us</a>
                 <a href="contact.html">Contact</a>
             </nav>
+
             <a href="discover.html" class="explore-btn">Explore</a>
-            <!-- Mobile menu -->
+
             <input type="checkbox" id="menu-toggle">
-            <label for="menu-toggle" class="menu-icon">
-                ☰
-            </label>
-                <nav class="mobile-nav">
-                    <a href="home.html" class="active">Home</a>
-                    <a href="destination.html">Destinations</a>
-                    <a href="discover.html">Discover</a>
-                    <a href="about.html">About us</a>
-                    <a href="contact.html">Contact</a>
-                    <a href="discover.html" class="mobile-explore">Explore</a>
-                </nav>
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            <nav class="mobile-nav">
+                <a href="home.html" class="active">Home</a>
+                <a href="destination.html">Destinations</a>
+                <a href="discover.html">Discover</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="discover.html" class="mobile-explore">Explore</a>
+            </nav>
         </div>
     </header>
+
     <main>
-        
-    </main>
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-content">
-                <!-- Footer brand -->
-                <div class="footer-brand">
-                    <a href="home.html" class="logo-text">CampuTrip</a>
-                    <p>Explore Cambodia</p>
-                    <p>CambodiaTrip is a travel discovery and recommendation directory helping international tourists explore authentic destinations, trusted local stays, transport, and tours across the Kingdom of Wonder. Users contact businesses directly — no booking fees, no commissions.</p>
-                </div>
-                <!-- Footer links -->
-                <div class="footer-link">
-                    <h3>Quick link</h3>
-                    <ul>
-                        <li><a href="home.html">Home</a></li>
-                        <li><a href="destination.html">Destination</a></li>
-                        <li><a href="discover.html">Discover</a></li>
-                        <li><a href="about.html">About us</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                        <li><a href="discover.html">Explore</a></li>
-                    </ul>
-                </div>
-                <!-- Popular -->
-                <div class="footer-popular">
-                    <h3>Popular hubs</h3>
-                    <ul>
-                        <li><a href="#">Siem Reap</a></li>
-                        <li><a href="#">Kampot</a></li>
-                        <li><a href="#">Kep</a></li>
-                        <li><a href="#">Koh Kong</a></li>
-                    </ul>
-                </div>
-                <div class="footer-contact">
-                    <h3>Direct Contact & Notices</h3>
-                    <p>
-                        <strong>Tourist Police Hotline:</strong> <a>117</a>
-                    </p>
-                    <p>
-                        <strong>Directory Support:</strong> <a>info@camputrip.com</a>
-                    </p>
-                    <div class="footer-notice">
-                        <h4>Direct Business Directory Notice</h4>
-                        <p>
-                            CampuTrip is an informational recommendation directory. We do not sell tickets or take bookings.
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-line"></div>
-            <div class="copyright">
-                <p>
-                    &copy; 2026 CampuTrip Discovery Platform. All right reserved.
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-badge">DIRECT DISCOVERY PLATFORM · ZERO COMMISSION MARKUPS</span>
+                <h1>Your Journey, <span>Your Cambodia.</span></h1>
+                <p class="hero-description">
+                    Discover beautiful destinations, trusted local services, and unforgettable
+                    experiences across Cambodia. CampuTrip recommends verified stays, transport,
+                    rentals, and guides — connect directly with local operators with zero booking fees.
                 </p>
-                <div class="footer-legal">
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms of Service</a>
-                    <a href="#">Cookie Settings</a>
+            </div>
+            <div class="trust-row">
+                    <div class="trust-item"><span><strong>100% Direct Contact</strong><small>Call, WhatsApp, or Visit</small></span></div>
+                    <div class="trust-item"><span><strong>Verified Locals</strong><small>Licensed operators only</small></span></div>
+                    <div class="trust-item"><span><strong>No Booking Fees</strong><small>Zero commission markup</small></span></div>
+                    <div class="trust-item"><span><strong>Authentic Khmer</strong><small>Real heritage journeys</small></span></div>
+                </div>
+        </section>
+
+        <section class="filter-section">
+            <div class="filter-card">
+                <form class="search-panel" id="searchForm">
+                    <div class="search-field">
+                        <label for="searchText">Destination or Service</label>
+                        <input type="text" id="searchText" placeholder="e.g. Siem Reap, Motorbike, Sokha...">
+                    </div>
+
+                    <div class="search-field">
+                        <label for="searchCategory">Category</label>
+                        <select id="searchCategory">
+                            <option value="all">All Categories</option>
+                            <option value="destination">Destinations</option>
+                            <option value="hotel">Hotels & Resorts</option>
+                            <option value="transport">Transport & Rentals</option>
+                            <option value="tour">Tours & Guides</option>
+                            <option value="dining">Dining</option>
+                        </select>
+                    </div>
+
+                    <div class="search-field">
+                        <label for="searchLocation">Location</label>
+                        <select id="searchLocation">
+                            <option value="all">All Cambodia</option>
+                            <option value="Siem Reap">Siem Reap</option>
+                            <option value="Phnom Penh">Phnom Penh</option>
+                            <option value="Kampot">Kampot</option>
+                            <option value="Kep">Kep</option>
+                            <option value="Koh Rong">Koh Rong</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="search-button">Search</button>
+                </form>
+
+                <div class="trending">
+                    <span>Trending:</span>
+                    <button type="button" data-search="Angkor Wat">Angkor Wat Sunrise Guide</button>
+                    <button type="button" data-search="Siem Reap">Sleeper Bus to Siem Reap</button>
+                    <button type="button" data-search="Koh Rong">Koh Rong Speedboat</button>
+                    <button type="button" data-search="Kampot">Kampot Pepper Tour</button>
                 </div>
             </div>
+        </section>
+
+        <!-- POPULAR DESTINATIONS -->
+        <section class="destination-section" id="popular-destinations">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">ICONIC REGIONS</span>
+                        <h2>Popular Destinations Across Cambodia</h2>
+                    </div>
+                    <p>From ancient stone sanctuaries to sun-drenched coastlines and river retreats, explore verified hubs with curated direct services.</p>
+                </div>
+
+                <div class="destination-grid">
+                    <article class="destination-card searchable" data-category="destination" data-location="Siem Reap">
+                        <div class="destination-photo">
+                            <img src="image/destination_img/angkor_wat.jpg" alt="Angkor Wat at sunrise">
+                            <span class="photo-tag">Heritage Hub</span>
+                            <span class="service-count">320+ Verified Services</span>
+                        </div>
+                        <div class="destination-info">
+                            <div class="destination-meta"><span>NORTHERN CAMBODIA</span><b>★ 4.9</b></div>
+                            <h3>Siem Reap</h3>
+                            <p>Temples of Angkor, Tonle Sap floating villages, and vibrant culture.</p>
+                            <div class="small-tags"><span>Angkor Wat</span><span>Pub Street</span><span>Banteay Srei</span></div>
+                            <a href="destination.html" class="destination-button">Explore Destination →</a>
+                        </div>
+                    </article>
+
+                    <article class="destination-card searchable" data-category="destination" data-location="Phnom Penh">
+                        <div class="destination-photo">
+                            <img src="image/destination_img/Phnom_penh.jpg" alt="Phnom Penh riverside at sunset">
+                            <span class="photo-tag">Capital City</span>
+                            <span class="service-count">210+ Verified Services</span>
+                        </div>
+                        <div class="destination-info">
+                            <div class="destination-meta"><span>CENTRAL RIVERBANKS</span><b>★ 4.8</b></div>
+                            <h3>Phnom Penh</h3>
+                            <p>Riverside promenade, shimmering Royal Palace, rich cultural heritage.</p>
+                            <div class="small-tags"><span>Royal Palace</span><span>National Museum</span><span>Mekong Cruises</span></div>
+                            <a href="destination.html" class="destination-button">Explore Destination →</a>
+                        </div>
+                    </article>
+
+                    <article class="destination-card searchable" data-category="destination" data-location="Kampot">
+                        <div class="destination-photo">
+                            <img src="image/destination_img/kampot.jpg" alt="Kampot river and green mountains">
+                            <span class="photo-tag">Nature & Serenity</span>
+                            <span class="service-count">145+ Verified Services</span>
+                        </div>
+                        <div class="destination-info">
+                            <div class="destination-meta"><span>SOUTHERN COAST</span><b>★ 4.9</b></div>
+                            <h3>Kampot</h3>
+                            <p>Riverside serenity, world-renowned organic pepper plantations and cool breezes.</p>
+                            <div class="small-tags"><span>Pepper Farms</span><span>Bokor Hill</span><span>River Kayaking</span></div>
+                            <a href="destination.html" class="destination-button">Explore Destination →</a>
+                        </div>
+                    </article>
+
+                    <article class="destination-card searchable" data-category="destination" data-location="Koh Rong">
+                        <div class="destination-photo">
+                            <img src="image/destination_img/koh_rong.jpg" alt="Turquoise beach on Koh Rong">
+                            <span class="photo-tag">Island Paradise</span>
+                            <span class="service-count">95+ Verified Services</span>
+                        </div>
+                        <div class="destination-info">
+                            <div class="destination-meta"><span>GULF OF THAILAND</span><b>★ 4.7</b></div>
+                            <h3>Koh Rong</h3>
+                            <p>Pristine turquoise waters, powder-white beaches, and island adventures.</p>
+                            <div class="small-tags"><span>Long Beach</span><span>Snorkeling</span><span>Plankton Tours</span></div>
+                            <a href="destination.html" class="destination-button">Explore Destination →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED BUSINESSES -->
+        <section class="business-section" id="featured-businesses">
+            <div class="container">
+                <div class="section-heading business-heading">
+                    <div>
+                        <span class="eyebrow">DIRECT LOCAL DIRECTORY</span>
+                        <h2>Featured Recommended Businesses & Services</h2>
+                        <p>Independently verified local operators. Reach them straight via direct telephone, WhatsApp, or official links.</p>
+                    </div>
+                    <a href="discover.html" class="view-all">View All in Directory →</a>
+                </div>
+
+                <div class="business-grid">
+                    <article class="business-card searchable" data-category="hotel" data-location="Siem Reap">
+                        <div class="business-photo"><img src="https://five-star-alliance.s3.amazonaws.com/field/image/nodes/2018/46383/0_central-lobby-G.jpg" alt="Resort swimming pool and tropical garden"><span class="business-type">Hotel & Resort</span><span class="rating">★ 4.9 (420 reviews)</span></div>
+                        <div class="business-info">
+                            <small>National Road 6 & Sivatha Blvd, Siem Reap</small>
+                            <h3>Sokha Angkor Resort</h3>
+                            <p>Luxury 5-star resort near Angkor temples. Features a grand saltwater swimming pool, serene Jasmine Spa, and authentic Khmer dining.</p>
+                            <div class="contact-box"><span>Direct Telephone:<b>+855 63 969 999</b></span><span>Verified Channel:<b>Official Website & Direct Desk</b></span></div>
+                            <div class="business-actions"><a href="discover.html">View Business Details</a><a class="phone-link" href="tel:+85563969999" aria-label="Call Sokha Angkor Resort">Call</a></div>
+                        </div>
+                    </article>
+
+                    <article class="business-card searchable" data-category="transport" data-location="Siem Reap">
+                        <div class="business-photo"><img src="https://victorymotorbike.com/image/carousels/25.PNG" alt="Motorbike rental shop"><span class="business-type">Motorbike Rental</span><span class="rating">★ 4.8 (310 reviews)</span></div>
+                        <div class="business-info">
+                            <small>Wat Bo Road, Siem Reap</small>
+                            <h3>Angkor Wheels Rental</h3>
+                            <p>Meticulously maintained Honda Scoopy & Click scooters. Includes sanitized certified helmets, phone mounts, lock chain, and roadside support.</p>
+                            <div class="contact-box"><span>WhatsApp / Call:<b>+855 12 884 219</b></span><span>Terms:<b>Passport Copy / No Passport Hold</b></span></div>
+                            <div class="business-actions"><a href="discover.html">View Business Details</a><a class="phone-link" href="https://wa.me/85512884219" aria-label="Message Angkor Wheels Rental">Chat</a></div>
+                        </div>
+                    </article>
+
+                    <article class="business-card searchable" data-category="transport" data-location="Phnom Penh">
+                        <div class="business-photo"><img src="https://www.baolau.com/images/transport_classes/SYV-B-GI.jpg" alt="Interior of a sleeper bus"><span class="business-type">Intercity Transport</span><span class="rating">★ 4.9 (1.1k reviews)</span></div>
+                        <div class="business-info">
+                            <small>Phnom Penh / Siem Reap Hubs</small>
+                            <h3>Giant Ibis Transport</h3>
+                            <p>Award-winning royal sleeper bus service connecting Phnom Penh, Siem Reap, Kampot, and Sihanoukville. USB charging ports & two licensed drivers.</p>
+                            <div class="contact-box"><span>Ticketing Hotline:<b>+855 23 999 333</b></span><span>Direct Terminal:<b>Night Market St. 106, Phnom Penh</b></span></div>
+                            <div class="business-actions"><a href="discover.html">View Business Details</a><a class="phone-link" href="tel:+85523999333" aria-label="Call Giant Ibis">Call</a></div>
+                        </div>
+                    </article>
+
+                    <article class="business-card searchable" data-category="dining" data-location="Phnom Penh">
+                        <div class="business-photo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzvGVXTfulUFofZHwxT-CeLlhPEI6_90oHcrM3-AvA25cUR98_H8nFyR8&s=10" alt="Khmer meal in a garden restaurant"><span class="business-type">Heritage Dining</span><span class="rating">★ 4.8 (890 reviews)</span></div>
+                        <div class="business-info">
+                            <small>Street 174, Phnom Penh</small>
+                            <h3>Romdeng Heritage Dining</h3>
+                            <p>Authentic Khmer cuisine served in a charming French colonial mansion with lush garden pool. Renowned for Fish Amok and beef lok lak.</p>
+                            <div class="contact-box"><span>Table Reservations:<b>+855 92 219 546</b></span><span>Social Purpose:<b>Hospitality Vocational Training</b></span></div>
+                            <div class="business-actions"><a href="discover.html">View Business Details</a><a class="phone-link" href="tel:+85592219546" aria-label="Call Romdeng">Call</a></div>
+                        </div>
+                    </article>
+
+                    <article class="business-card searchable" data-category="tour" data-location="Siem Reap">
+                        <div class="business-photo"><img src="https://cdn.getyourguide.com/image/format=auto%2Cfit=crop%2Cgravity=auto%2Cquality=60%2Cwidth=375%2Cheight=375%2Cdpr=2/tour_img/ef831f9f3f78a67b91dda45e656385383fc9c3440f06063a904d9520693c405b.jpeg" alt="Local guide explaining Angkor temple carvings"><span class="business-type">Licensed Tour Guide</span><span class="rating">★ 5.0 (540 reviews)</span></div>
+                        <div class="business-info">
+                            <small>Siem Reap & Angkor Archaeological Park</small>
+                            <h3>Angkor Sunrise Heritage Tours</h3>
+                            <p>Led by Ministry of Tourism licensed guide Mr. Dara. Master of Khmer architecture, hidden Angkor circuits, and temple photography perspectives.</p>
+                            <div class="contact-box"><span>Guide Dara (WhatsApp):<b>+855 17 552 901</b></span><span>Languages:<b>Fluent English, French, Khmer</b></span></div>
+                            <div class="business-actions"><a href="discover.html">View Business Details</a><a class="phone-link" href="https://wa.me/85517552901" aria-label="Message tour guide">Chat</a></div>
+                        </div>
+                    </article>
+
+                    <article class="business-card searchable" data-category="tour" data-location="Kampot">
+                        <div class="business-photo"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/35/79/39/getlstd-property-photo.jpg?w=1200&h=-1&s=1" alt="Kayaking along a calm Cambodian river"><span class="business-type">Community Eco-Tour</span><span class="rating">★ 4.9 (185 reviews)</span></div>
+                        <div class="business-info">
+                            <small>Stung Treng & Kratie Border</small>
+                            <h3>Mekong Dolphin Eco Kayaking</h3>
+                            <p>Community-run river kayaking supporting dolphin sanctuary protection. Experienced local boatmen and homestay arrangements.</p>
+                            <div class="contact-box"><span>Direct Coordinator:<b>+855 97 732 108</b></span><span>Community Benefit:<b>100% Village Fund Retained</b></span></div>
+                            <div class="business-actions"><a href="discover.html">View Business Details</a><a class="phone-link" href="tel:+85597732108" aria-label="Call eco-tour coordinator">Call</a></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHY CHOOSE US -->
+        <section class="why-section">
+            <div class="container why-box">
+                <span class="eyebrow">DIRECT DISCOVERY VS MIDDLEMEN</span>
+                <h2>Why Travelers Choose CambodiaTrip</h2>
+                <p class="why-intro">International booking aggregators take up to 25% commissions from Cambodian family-run operations. We connect you directly so everyone wins.</p>
+
+                <div class="why-grid">
+                    <article class="why-card">
+                        
+                        <span class="pillar">PILLAR 01</span>
+                        <h3>Direct Business Contact</h3>
+                        <p>Call, WhatsApp, or visit official websites, or walk straight in. Ask custom questions, coordinate preferred times, and negotiate discounts with zero booking middleman friction.</p>
+                        <b>Zero intermediary commissions</b>
+                    </article>
+                    <article class="why-card">
+                        
+                        <span class="pillar">PILLAR 02</span>
+                        <h3>Handpicked Quality & Safety</h3>
+                        <p>Every listing is curated. We check licensed tour guides, credentials, and vehicle maintenance records before displaying address locations across Cambodia.</p>
+                        <b>Strict anti-scam verification</b>
+                    </article>
+                    <article class="why-card">
+                        
+                        <span class="pillar">PILLAR 03</span>
+                        <h3>Support Local Communities</h3>
+                        <p>Your money goes 100% straight to Cambodian drivers, boutique hoteliers, and culinary artisans. Empower local economies directly without corporate offshore leakage.</p>
+                        <b>100% value stays with locals</b>
+                    </article>
+                </div>
+
+                <div class="why-note"><div><strong>Always 100% Free For International Travelers</strong><small>We never charge you service fees, card transaction surcharges, or hidden markups.</small></div><b>Cambodian Tourism Directory Standard</b></div>
+            </div>
+        </section>
+
+        <!-- PRACTICAL ADVICE -->
+        <section class="advice-section">
+            <div class="container">
+                <span class="eyebrow">ESSENTIAL TRAVEL KNOW-HOW</span>
+                <h2>Essential Practical Advice for Cambodia</h2>
+                <p class="advice-intro">Key details every visitor should know before arriving at Phnom Penh or Siem Reap international airports.</p>
+
+                <div class="advice-grid">
+                    <article class="advice-card"><h3>Visa on Arrival</h3><p>Available at all international airports (USD 30 cash). Official eVisa also accepted online via <a href="https://www.evisa.gov.kh/" target="_blank" rel="noopener">evisa.gov.kh</a>.</p></article>
+                    <article class="advice-card"><h3>Dual Currencies</h3><p>US Dollars (USD) & Cambodian Riel (KHR) circulate universally. Expect change for small amounts under 1 USD to be in Riel (approx. 4,000 KHR = $1).</p></article>
+                    <article class="advice-card"><h3>Tourist SIM Cards</h3><p>Smart and Cellcard offer tourist packages from $5 for 4GB. Easily purchased at airport arrivals or town convenience stores.</p></article>
+                    <article class="advice-card"><h3>Weather & Seasons</h3><p>Two distinct seasons: Nov–Feb (ideal temple exploration), Warm green season (Jun–Oct) with vibrant emerald rice paddies and fewer crowds.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CALL TO ACTION -->
+        <section class="final-cta">
+            <div class="container cta-box">
+                <div>
+                    <span class="eyebrow">KINGDOM OF WONDER AWAITS</span>
+                    <h2>Ready to Plan Your Cambodia Journey?</h2>
+                    <p>Browse verified direct directory of local businesses, verified drivers, boutique accommodations, and registered guides across Cambodia.</p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="destination.html" class="cta-primary">Explore All Destinations</a>
+                    <a href="discover.html" class="cta-outline">Browse Discover Directory</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <!-- Footer brand -->
+          <div class="footer-brand">
+            <a href="home.html" class="logo-text">CambodiaTrip</a>
+            <p>Explore Cambodia</p>
+            <p>
+              CambodiaTrip is a travel discovery and recommendation directory
+              helping international tourists explore authentic destinations,
+              trusted local stays, transport, and tours across the Kingdom of
+              Wonder. Users contact businesses directly — no booking fees, no
+              commissions.
+            </p>
+          </div>
+          <!-- Footer links -->
+          <div class="footer-link">
+            <h3>Quick link</h3>
+            <ul>
+              <li><a href="home.html">Home</a></li>
+              <li><a href="destination.html">Destination</a></li>
+              <li><a href="discover.html">Discover</a></li>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="discover.html">Explore</a></li>
+            </ul>
+          </div>
+          <!-- Popular -->
+          <div class="footer-popular">
+            <h3>Popular hubs</h3>
+            <ul>
+              <li><a href="#">Siem Reap</a></li>
+              <li><a href="#">Kampot</a></li>
+              <li><a href="#">Kep</a></li>
+              <li><a href="#">Koh Kong</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h3>Direct Contact & Notices</h3>
+            <p><strong>Tourist Police Hotline:</strong> <a>117</a></p>
+            <p><strong>Directory Support:</strong> <a>info@camputrip.com</a></p>
+            <div class="footer-notice">
+              <h4>Direct Business Directory Notice</h4>
+              <p>
+                CambodiaTrip is an informational recommendation directory. We do
+                not sell tickets or take bookings.
+              </p>
+            </div>
+          </div>
+        </div>  
+        <div class="footer-line"></div>
+        <div class="copyright">
+          <p>&copy; 2026 CambodiaTrip Discovery Platform. All right reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Settings</a>
+          </div>
         </div>
+      </div>
     </footer>
+
+    <script src="js/home.js"></script>
 </body>
 </html>
