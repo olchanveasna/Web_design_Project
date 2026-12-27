@@ -28,7 +28,7 @@ const destinations = [
         ],
         season: "November to February: Dry and comfortable (24°C - 30°C). Perfect for pre-dawn temple tours.",
         transport: "Private Remorque (Tuk-Tuk) charters range from $15-$25 USD/day for the inner Angkor circuit. Book directly with local drivers via Telegram or hotel hubs.",
-        panelImage: "image/destination_img/siem_reap_panel.jpg",
+        panelImage: "image/destination_img/siem_reap_panel.jpeg",
         mapUrl: "https://maps.app.goo.gl/ffQtJkpF9oxDFNfc9"
     },
     {
