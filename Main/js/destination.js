@@ -88,8 +88,17 @@ function openPanel(id){
         <ul>
             ${d.attractions.map(a => `<li>${a}</li>`).join("")}
         </ul>
-        <h4>Best Season</h4>
-        <p>${d.season}</p>
+        <div class="panel-season">
+            <div class="panel-season-title">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"/>
+                    <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+                </svg>
+                Best Travel Season
+            </div>
+            <p><strong>Season:</strong> ${d.season}</p>
+        </div>
         <h4>Getting Around</h4>
         <p>${d.transport}</p>
         <a class="panel-map" href="${d.mapUrl}" target="_blank" rel="noopener">
