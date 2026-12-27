@@ -1,11 +1,468 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
+
+    <title>Contact Us | CambodiaTrip</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+    <link rel="stylesheet" href="../Main/css/contact.css">
+
+    <script src="script.js" defer></script>
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
     
+    <style>
+        .error-text { display: block; min-height: 1.2em; color: #c62828; font-size: 0.85rem; }
+        .invalid { border: 1px solid #c62828 !important; }
+
+        .faq-question {
+            display: flex; justify-content: space-between; gap: 1rem; width: 100%;
+            padding: 0; border: 0; background: none; color: inherit;
+            font: inherit; text-align: left; cursor: pointer;
+        }
+        .faq-question::after { content: "+"; }
+        .faq-question[aria-expanded="true"]::after { content: "−"; }
+
+        [hidden] { display: none !important; }
+
+        .faq-card h3 { display: block !important; visibility: visible !important; opacity: 1 !important; }
+        .faq-card .faq-question {
+            display: flex !important; visibility: visible !important; opacity: 1 !important;
+            width: 100% !important; height: auto !important; margin: 0 !important; padding: 0 !important;
+            background: transparent !important; color: #004d40 !important;
+            font-size: 1.15rem !important; line-height: 1.4 !important;
+        }
+        #submitBtn {
+            display: inline-block !important; visibility: visible !important; opacity: 1 !important;
+            background: #004d40 !important; color: #fff !important; font-size: 1rem !important;
+            padding: 12px 24px !important; border: 0; border-radius: 8px; cursor: pointer;
+            position: relative; z-index: 1; pointer-events: auto !important;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="home.html" class="logo-text">CampuTrip</a>
+                <p class="sub-logo">Explore Cambodia</p>
+            </div>
+            <nav class="nav-links">
+                <a href="home.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="discover.html">Discover</a>
+                <a href="about.html">About us</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            <a href="discover.html" class="explore-btn">Explore</a>
+            <!-- Mobile menu -->
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">
+                ☰
+            </label>
+                <nav class="mobile-nav">
+                    <a href="home.html">Home</a>
+                    <a href="destinations.html">Destinations</a>
+                    <a href="discover.html">Discover</a>
+                    <a href="about.html">About us</a>
+                    <a href="contact.html" class="active">Contact</a>
+                    <a href="discover.html" class="mobile-explore">Explore</a>
+                </nav>
+        </div>
+    </header>
+
+
+    </div>
+</header>
+
+
+<main>
+
+    <!-- Page Introduction -->
+
+    <section class="intro container">
+
+        <div>
+            <span class="tag">Direct Traveler Support & Community Directory</span>
+
+            <h1>Get in Touch</h1>
+
+            <p>
+                Have questions about traveling in Cambodia or want to
+                recommend a local business? We would love to hear from you.
+            </p>
+        </div>
+
+        <div class="clock-card">
+            <span>Indochina Time (ICT)</span>
+            <h3 id="liveClock">00:00:00</h3>
+            <p>Monday – Saturday, 8am–6pm</p>
+        </div>
+
+    </section>
+
+
+    <!-- Main Contact Section -->
+
+    <section class="contact-section container">
+
+        <!-- Left Column -->
+
+        <div class="left-column">
+
+            <div class="contact-card">
+
+                <h3>Cambodia Discovery Desk</h3>
+
+                <div class="contact-item">
+                    <span class="material-symbols-outlined">mail</span>
+                    <div>
+                        <small>Project Inquiries</small>
+                        <a href="mailto:hello@cambodiatrip-project.org">
+                            hello@cambodiatrip-project.org
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="material-symbols-outlined">pin_drop</span>
+                    <div>
+                        <small>Field Bases</small>
+                        <p>Phnom Penh & Siem Reap</p>
+                        <small>Kingdom of Cambodia</small>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="material-symbols-outlined">schedule</span>
+                    <div>
+                        <small>Community Response Hours</small>
+                        <p>Monday – Saturday</p>
+                        <small>8:00 AM – 6:00 PM ICT (GMT+7)</small>
+                    </div>
+                </div>
+
+                <h4>Connect on Travel Channels</h4>
+
+                <div class="social-links">
+                    <a href="#">Facebook Community</a>
+                    <a href="#">Instagram Highlights</a>
+                    <a href="#">Telegram Travelers</a>
+                </div>
+
+            </div>
+
+
+            <!-- Emergency Numbers -->
+
+            <div class="emergency-card">
+
+                <h3>Essential Tourist Helplines</h3>
+
+                <p>Official Cambodian national emergency contact lines</p>
+
+                <div class="emergency-grid">
+
+                    <div class="emergency-item">
+                        <h4>Tourist Police</h4>
+                        <strong>117</strong>
+                        <p>+855 23 724 793</p>
+                    </div>
+
+                    <div class="emergency-item">
+                        <h4>Ambulance / Medical</h4>
+                        <strong class="error">119</strong>
+                        <p>National Response Center</p>
+                    </div>
+
+                    <div class="emergency-item">
+                        <h4>Phnom Penh Airport</h4>
+                        <strong>+855 23 890 520</strong>
+                        <p>PNH Flight Information</p>
+                    </div>
+
+                    <div class="emergency-item">
+                        <h4>Siem Reap Airport</h4>
+                        <strong>+855 63 962 499</strong>
+                        <p>SAI Airport Direct Line</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Notice -->
+
+            <div class="notice">
+                <h3>Direct Business Directory Notice</h3>
+
+                <p>
+                    CambodiaTrip is an informational recommendation directory.
+                    To book hotels, reserve bus seats, or rent motorbikes,
+                    please contact businesses directly.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- Right Column -->
+
+        <div class="right-column">
+
+            <div class="form-card">
+
+                <h2>Send an Inquiry or Recommendation</h2>
+
+                <p>
+                    Direct feedback goes straight to our editorial
+                    and curation coordinators.
+                </p>
+
+                <div id="confirmationAlert" class="success-message" hidden>
+                    <h3>Inquiry Successfully Received!</h3>
+                    <p>
+                        Thank you! Your inquiry has been received.
+                        We typically respond within 24 operational hours.
+                    </p>
+                </div>
+
+
+                <form id="contactForm">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input
+                                type="text"
+                                id="fullName"
+                                placeholder="e.g. Sarah Jenkins"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emailAddress">Email Address *</label>
+                            <input
+                                type="email"
+                                id="emailAddress"
+                                placeholder="sarah@example.com"
+                                required
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="category">I am an... *</label>
+
+                        <select id="category" required>
+                            <option value="International Tourist">
+                                International Tourist
+                            </option>
+
+                            <option value="Local Business Owner">
+                                Local Business Owner
+                            </option>
+
+                            <option value="Tour Guide / Operator">
+                                Tour Guide / Operator
+                            </option>
+
+                            <option value="General Question">
+                                General Question / Feedback
+                            </option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            placeholder="Question about Kampot transport"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+
+                        <textarea
+                            id="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                        ></textarea>
+                    </div>
+
+
+                    <div class="form-footer">
+
+                        <span>
+                            Your information is never sold or shared.
+                        </span>
+
+                        <button type="submit" id="submitBtn">
+                            Send Message →
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <div class="community-card">
+                <h3>Community-Led Tourism</h3>
+
+                <p>
+                    Every message helps us audit listings and highlight
+                    genuine local family-run businesses across Cambodia.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FAQ Section -->
+
+    <section class="faq-section">
+
+        <div class="container">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <p>Quick answers to help you understand how CambodiaTrip works.</p>
+
+            <div class="faq-grid">
+
+                <div class="faq-card">
+                    <span>01</span>
+
+                    <h3><button type="button" class="faq-question" aria-expanded="true" aria-controls="faq1">Does CambodiaTrip charge booking fees?</button></h3>
+
+                    <p id="faq1" class="faq-answer">
+                        No. CambodiaTrip is 100% free and does not process
+                        bookings. You connect with businesses directly.
+                    </p>
+                </div>
+
+
+                <div class="faq-card">
+                    <span>02</span>
+
+                    <h3><button type="button" class="faq-question" aria-expanded="true" aria-controls="faq2">How do I contact hotels or rental shops?</button></h3>
+
+                    <p id="faq2" class="faq-answer">
+                        Every listing includes direct contact details,
+                        phone numbers, and official websites.
+                    </p>
+                </div>
+
+
+                <div class="faq-card">
+                    <span>03</span>
+
+                    <h3><button type="button" class="faq-question" aria-expanded="true" aria-controls="faq3">Can I suggest a local business?</button></h3>
+
+                    <p id="faq3" class="faq-answer">
+                        Yes. Submit the business information using
+                        our contact form.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <!-- Footer brand -->
+                <div class="footer-brand">
+                    <a href="home.html" class="logo-text">CampuTrip</a>
+                    <p>Explore Cambodia</p>
+                    <p>CambodiaTrip is a travel discovery and recommendation directory helping international tourists explore authentic destinations, trusted local stays, transport, and tours across the Kingdom of Wonder. Users contact businesses directly — no booking fees, no commissions.</p>
+                </div>
+                <!-- Footer links -->
+                <div class="footer-link">
+                    <h3>Quick link</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="#">Destination</a></li>
+                        <li><a href="#">Discover</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Explore</a></li>
+                    </ul>
+                </div>
+                <!-- Popular -->
+                <div class="footer-popular">
+                    <h3>Popular hubs</h3>
+                    <ul>
+                        <li><a href="#">Siem Reap</a></li>
+                        <li><a href="#">Kampot</a></li>
+                        <li><a href="#">Kep</a></li>
+                        <li><a href="#">Koh Kong</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Direct Contact & Notices</h3>
+                    <p>
+                        <strong>Tourist Police Hotline:</strong> <a>117</a>
+                    </p>
+                    <p>
+                        <strong>Directory Support:</strong> <a>info@camputrip.com</a>
+                    </p>
+                    <div class="footer-notice">
+                        <h4>Direct Business Directory Notice</h4>
+                        <p>
+                            CampuTrip is an informational recommendation directory. We do not sell tickets or take bookings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-line"></div>
+            <div class="copyright">
+                <p>
+                    &copy; 2026 CampuTrip Discovery Platform. All right reserved.
+                </p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>   
+
 </body>
 </html>
