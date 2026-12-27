@@ -101,3 +101,38 @@
     margin-top: 32px;
     padding-top: 20px;
 }
+/* ===== Tablet: 2 columns ===== */
+@media (max-width: 992px) {
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+    .footer-brand {
+        grid-column: 1 / -1;      /* brand block takes the full first row */
+    }
+}
+
+/* ===== Phone: 1 column ===== */
+@media (max-width: 600px) {
+    .footer {
+        padding: 40px 16px 24px;
+    }
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .copyright {
+        flex-direction: column;   /* stack the text and the links */
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .copyright p {
+        margin-right: 0;
+    }
+    .copyright .footer-legal {
+        margin-left: 0;           /* cancel the push to the right */
+        flex-wrap: wrap;          /* links wrap if the line is too long */
+        gap: 12px 18px;
+    }
+}
