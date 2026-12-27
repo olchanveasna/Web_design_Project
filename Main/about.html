@@ -3,9 +3,285 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CambodiaTrip | About Us</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0..1&amp;icon_names=accessibility_new,arrow_downward,bolt,call_split,check,check_circle,contact_phone,eco,expand_more,explore,find_replace,format_quote,group,html,menu,nature_people,policy,send,stars,storefront,verified,visibility&amp;display=block">
+    <link rel="stylesheet" href="css/about.css">
 </head>
-<body>
-    
+<body class="about-page">
+    <header class="navbar">
+        <div class="container">
+            <a class="brand" href="home.html">
+                <img src="image/about_img/logo.jpg" alt="">
+                <span>CambodiaTrip<small>Travel Discovery</small></span>
+            </a>
+            <input type="checkbox" id="menu-toggle" aria-label="Navigation menu" aria-controls="navigation">
+            <nav class="nav-links" id="navigation">
+                <a href="home.html">Home</a>
+                <a href="destination.html">Destinations</a>
+                <a href="discover.html">Discover</a>
+                <a href="about.html" class="active" aria-current="page">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="discover.html" class="explore-btn">Explore</a>
+                <img class="profile" src="image/about_img/profile.jpg" alt="Profile">
+                <label for="menu-toggle" class="menu-icon"><span class="icon" aria-hidden="true">menu</span></label>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-hero">
+            <div class="container hero-content">
+                <div>
+                    <span class="label mission-label"><span class="icon" aria-hidden="true">eco</span>Direct Discovery &amp; Community Mission</span>
+                    <h1>Empowering Independent Travelers in Cambodia</h1>
+                    <p>CambodiaTrip was created to connect international tourists directly with authentic, trustworthy local travel services and unforgettable destinations across the Kingdom of Wonder.</p>
+                    <div class="hero-links">
+                        <a class="btn btn-accent" href="#story">Read Our Purpose <span class="icon" aria-hidden="true">arrow_downward</span></a>
+                        <a class="btn btn-primary" href="#team"><span class="icon" aria-hidden="true">group</span> Meet The Creators</a>
+                    </div>
+                </div>
+                <aside class="commission">
+                    <h2 class="label">Commission Model <span class="icon" aria-hidden="true">find_replace</span></h2>
+                    <p><strong>0%</strong> intermediary fees</p>
+                    <p>100% of your excursion, tuk-tuk, boat, and guesthouse spending flows straight into the local economy without third-party deductions.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section class="container story" id="story">
+            <span class="label">Origin &amp; Conviction</span>
+            <h2>Why CambodiaTrip Exists</h2>
+            <div class="story-grid">
+                <article class="panel statement">
+                    <h3 class="label">Project Statement</h3>
+                    <blockquote>“CambodiaTrip is a travel recommendation platform designed to help international visitors discover destinations, hotels, transportation, and useful local services throughout Cambodia.”</blockquote>
+                    <div class="highlight">
+                        <span class="icon" aria-hidden="true">explore</span>
+                        <p><strong>Authentic Discovery Protocol</strong>Bridging visitors and operators with transparency</p>
+                    </div>
+                    <span class="icon quote" aria-hidden="true">format_quote</span>
+                </article>
+                <article class="panel problem">
+                    <span class="icon tile" aria-hidden="true">call_split</span>
+                    <h3>The Problem with Global Middlemen</h3>
+                    <p>Many booking platforms charge <strong>15-25% commissions</strong> to local operators and intentionally restrict direct communication. This extracts vital income from family businesses and creates friction for travelers.</p>
+                    <p>CambodiaTrip eliminates the middleman, providing accurate direct phone numbers, Telegram/WhatsApp contacts, GPS locations, and practical local advice so travelers can support Cambodian entrepreneurs directly.</p>
+                    <p class="note"><span class="icon" aria-hidden="true">contact_phone</span> Direct Dial • Direct Telegram • Direct Payment</p>
+                </article>
+                <div class="panel community">
+                    <span>Local Empowerment</span>
+                    <h3>Real People. Real Communities.</h3>
+                </div>
+                <article class="panel mission">
+                    <span class="icon tile" aria-hidden="true">nature_people</span>
+                    <h3>Our Mission</h3>
+                    <p>Promote sustainable tourism, transparent local business discovery, and hassle-free travel planning for international visitors worldwide.</p>
+                    <ul class="checks">
+                        <li>Zero markup on published listings</li>
+                        <li>Ethical animal welfare guidelines</li>
+                        <li>Cultural heritage preservation focus</li>
+                    </ul>
+                </article>
+                <article class="panel vision">
+                    <span class="icon tile" aria-hidden="true">visibility</span>
+                    <h3>Our Vision</h3>
+                    <p>To be the most trusted, comprehensive direct travel discovery companion for exploring Cambodia — from the vibrant street alleys of Phnom Penh to quiet coastal islands and remote jungle provinces.</p>
+                    <p class="note"><span class="icon" aria-hidden="true">stars</span>Kingdom of Wonder Verified Standard</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="impact">
+            <div class="container panel comparison">
+                <div>
+                    <span class="label">Direct Impact Comparison</span>
+                    <h2>Where Does Your Travel Dollar Go?</h2>
+                    <p>Standard commercial OTAs silently syphon vital capital off foreign transactions. Here is a side-by-side view of a $100 excursion booked through CambodiaTrip versus an offshore booking platform.</p>
+                    <div class="legend"><span>Direct Local Revenue</span><span>Commission Leakage</span></div>
+                </div>
+                <div class="chart">
+                    <div>
+                        <p>Standard Corporate OTA <span>Local Operator Keeps: ~$78</span></p>
+                        <div class="bar"><span>78% Host Income</span><span>22% Fees</span></div>
+                        <small>Includes payment gateway split, middleman service charges, and listing commissions.</small>
+                    </div>
+                    <div class="direct">
+                        <p>CambodiaTrip Direct Discovery <span>Local Operator Keeps: $100</span></p>
+                        <div class="bar">100% Direct to Local Entrepreneur</div>
+                        <small>Zero cut taken. Direct cash or Bakong KHQR directly to host.</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container technology">
+            <div>
+                <span class="label">Engineering Philosophy</span>
+                <h2>Technology &amp; Development Stack</h2>
+                <p>Built purposefully lightweight so visitors with intermittent mobile cellular roaming in rural provinces can still navigate and contact guides instantly.</p>
+                <div class="panel highlight">
+                    <span class="score">98</span>
+                    <p><strong>Lighthouse Performance</strong>Ultra-lightweight DOM footprint</p>
+                </div>
+            </div>
+            <div class="features">
+                <article class="panel">
+                    <span class="icon tile" aria-hidden="true">html</span>
+                    <h3>Clean Semantic Core</h3>
+                    <p>Project built with clean semantic HTML5, modern CSS3 &amp; Tailwind design system tokens, and modular JavaScript prototype interactions.</p>
+                    <small>Semantic Integrity</small>
+                </article>
+                <article class="panel">
+                    <span class="icon tile" aria-hidden="true">bolt</span>
+                    <h3>Lightning Speed</h3>
+                    <p>Optimized for lightning-fast loading across mobile, tablet, and desktop devices without bloated third-party trackers or ad payloads.</p>
+                    <small>&lt; 1.2s Full Render</small>
+                </article>
+                <article class="panel">
+                    <span class="icon tile" aria-hidden="true">accessibility_new</span>
+                    <h3>WCAG Accessible</h3>
+                    <p>Focused on accessibility, legible typography, high-contrast tokens, and authentic travel content curated for all traveler backgrounds.</p>
+                    <small>Plus Jakarta Sans</small>
+                </article>
+            </div>
+        </section>
+
+        <section class="container team" id="team">
+            <div class="team-heading">
+                <div>
+                    <span class="label">Passionate Builders</span>
+                    <h2>The Core Team Behind CambodiaTrip</h2>
+                </div>
+                <p>Dedicated digital craftsmen, researchers, and content designers committed to transforming travel discovery in the Kingdom of Wonder.</p>
+            </div>
+            <div class="members">
+                <article class="panel">
+                    <figure>
+                        <img src="image/about_img/reach.jpg" alt="Reach and his UI design work">
+                        <figcaption>UI Lead</figcaption>
+                    </figure>
+                    <h3>Reach <small>01</small></h3>
+                    <p class="role">CSS Design &amp; UI Styling Lead</p>
+                    <p>Crafted the visual identity, responsive layouts, Plus Jakarta Sans type system, and Deep Teal brand theme.</p>
+                    <p class="focus">Focus Area <strong>Design Tokens &amp; CSS</strong></p>
+                </article>
+                <article class="panel">
+                    <figure>
+                        <img src="image/about_img/veasna.jpg" alt="Veasna at his development desk">
+                        <figcaption>Dev Arch</figcaption>
+                    </figure>
+                    <h3>Veasna <small>02</small></h3>
+                    <p class="role">Frontend Architecture &amp; Interactions</p>
+                    <p>Built interactive directory filtering, search mechanics, and responsive mobile navigation components.</p>
+                    <p class="focus">Focus Area <strong>Client JavaScript</strong></p>
+                </article>
+                <article class="panel">
+                    <figure>
+                        <img src="image/about_img/hak.jpg" alt="Hak visiting a Cambodian temple">
+                        <figcaption>Field Lead</figcaption>
+                    </figure>
+                    <h3>Hak <small>03</small></h3>
+                    <p class="role">Travel Research &amp; Directory Curation</p>
+                    <p>Researched and vetted Cambodian transport routes, hotel profiles, rental standards, and destination highlights.</p>
+                    <p class="focus">Focus Area <strong>Field Groundwork</strong></p>
+                </article>
+                <article class="panel">
+                    <figure>
+                        <img src="image/about_img/dun.jpg" alt="Dun working on travel guides">
+                        <figcaption>UX &amp; Copy</figcaption>
+                    </figure>
+                    <h3>Dun <small>04</small></h3>
+                    <p class="role">Content &amp; User Experience</p>
+                    <p>Developed international tourist guides, traveler safety advisories, and direct contact UX workflows.</p>
+                    <p class="focus">Focus Area <strong>Safety &amp; Tourist UX</strong></p>
+                </article>
+            </div>
+        </section>
+
+        <details class="container standards">
+            <summary>
+                <span class="highlight">
+                    <span class="icon" aria-hidden="true">policy</span>
+                    <span><strong>How We Vet Listings</strong>Every stay, tuk-tuk driver, boat transfer, and cultural tour must meet clear ethical principles.</span>
+                </span>
+                <span class="review"><span>Review</span><span>Hide</span> Directory Standards <span class="icon" aria-hidden="true">expand_more</span></span>
+            </summary>
+            <div class="criteria">
+                <p><strong>1. Transparent Pricing</strong>No bait-and-switch quotes. Direct prices must reflect real rates quoted to independent walk-ins or direct callers.</p>
+                <p><strong>2. Verified Direct Lines</strong>All telephone and instant messaging channels are dialed and confirmed live before appearing in the directory.</p>
+                <p><strong>3. Traveler Safety Focus</strong>Zero tolerance for unsafe water vessels, unlicensed jungle guides, or predatory commission tourist stops.</p>
+            </div>
+        </details>
+
+        <section class="container business">
+            <div>
+                <span class="label"><span class="icon" aria-hidden="true">storefront</span> Free Directory Inclusion</span>
+                <h2>Are you a local Cambodian business owner?</h2>
+                <p>Request to be featured in our direct directory for free. We support honest, high-quality local hospitality, transport, and guide services with 100% direct client contact and zero commissions.</p>
+                <ul class="checks">
+                    <li>No Setup Fees</li>
+                    <li>Direct Phone &amp; Telegram Link</li>
+                    <li>Featured in Route Guides</li>
+                </ul>
+            </div>
+            <a class="btn btn-accent" href="contact.html">Contact Our Team <span class="icon" aria-hidden="true">send</span></a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a class="brand" href="home.html"><img src="image/about_img/logo.jpg" alt="">CambodiaTrip</a>
+                    <p>CambodiaTrip is a travel discovery and recommendation directory helping international tourists explore authentic destinations, trusted local stays, transport, and tours across the Kingdom of Wonder. Users contact businesses directly — no booking fees, no commissions.</p>
+                    <span class="label"><span class="icon" aria-hidden="true">verified</span>Direct Discovery Network</span>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="destination.html">Destinations</a></li>
+                        <li><a href="discover.html">Discover Directory</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Travel FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Popular Hubs</h3>
+                    <ul>
+                        <li><a href="destination.html">Siem Reap &amp; Angkor</a></li>
+                        <li><a href="destination.html">Phnom Penh</a></li>
+                        <li><a href="destination.html">Kampot &amp; Kep</a></li>
+                        <li><a href="destination.html">Koh Rong Islands</a></li>
+                        <li><a href="destination.html">Battambang</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Direct Contact &amp; Notices</h3>
+                    <p><strong>Tourist Police Hotline:</strong> 117</p>
+                    <p><strong>Directory Support:</strong> info@cambodiatrip.com</p>
+                    <div class="footer-notice">
+                        <h4>Direct Business Directory Notice</h4>
+                        <p>CambodiaTrip is an informational recommendation directory. We do not sell tickets or take bookings.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 CambodiaTrip Discovery Platform. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>

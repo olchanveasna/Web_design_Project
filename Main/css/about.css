@@ -1,0 +1,1032 @@
+.about-page {
+    --font-heading: "Times New Roman", serif;
+    --font-body: "Inter", sans-serif;
+    --heading: #00362f;
+    --text: #3f4946;
+    --background: #eafef6;
+    --surface-soft: #e4f8f0;
+    --accent: #fec24a;
+    --gold: #7c5800;
+    --mint: #def2ea;
+    --muted: #82beb3;
+    --error: #ba1a1a;
+    background: var(--background);
+    font: 14px/1.625 var(--font-body);
+}
+
+.about-page .container {
+    width: min(100% - 64px, 1216px);
+}
+
+.about-page h1,
+.commission strong {
+    font: bold 56px/68px var(--font-heading);
+    letter-spacing: -0.025em;
+}
+
+.about-page h2 {
+    font-size: 36px;
+    line-height: 46px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    margin: 8px 0;
+}
+
+.about-page h3,
+.about-page .brand,
+.standards .highlight strong {
+    font: 600 20px/28px var(--font-heading);
+    letter-spacing: -0.01em;
+}
+
+.about-page small,
+.about-page .label,
+.legend, .bar, .checks, .note, .focus, figcaption, .community span {
+    font: 600 12px/16px var(--font-body);
+    letter-spacing: 0.02em;
+}
+
+.about-page .label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    letter-spacing: 0.05em;
+    margin: 0;
+}
+
+.icon, .checks li::before {
+    font: normal 24px/1 "Material Symbols Outlined";
+    display: inline-block;
+    flex-shrink: 0;
+    white-space: nowrap;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+.tile {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: var(--mint);
+    color: var(--heading);
+}
+
+.about-page .navbar {
+    position: fixed;
+    height: 77px;
+    border-color: #bfc9c5;
+}
+
+.about-page .navbar .container {
+    margin-inline: auto;
+    padding: 0;
+}
+
+.brand, .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--heading);
+}
+
+.explore-btn::after {
+    content: "";
+    position: absolute;
+    inset: 2px -18px 2px auto;
+    border-right: 1px solid #bfc9c5;
+}
+
+.brand img, .profile {
+    width: 32px;
+    height: 32px;
+}
+
+.navbar .brand {
+    line-height: 20px;
+    letter-spacing: -0.025em;
+}
+
+.brand small {
+    display: block;
+    margin-top: 2px;
+    line-height: 15px;
+    color: var(--gold);
+}
+
+.nav-links, .explore-btn, .about-page .btn, .review, .highlight strong, .chart p {
+    font: 600 14px/20px var(--font-body);
+    letter-spacing: 0.01em;
+}
+
+.nav-links, .nav-actions {
+    gap: 16px;
+    align-items: center;
+}
+
+.nav-links a {
+    padding: 4px 8px;
+}
+
+.nav-links .active {
+    padding-inline: 16px;
+    font: 400 16px/24px var(--font-body);
+    letter-spacing: normal;
+    background: var(--heading);
+}
+
+.explore-btn {
+    position: relative;
+    padding: 8px 24px;
+    border: 1px solid var(--accent);
+}
+
+.profile {
+    margin-left: 5px;
+    border-radius: 50%;
+    outline: 2px solid var(--accent);
+    object-fit: cover;
+}
+
+.about-hero {
+    display: grid;
+    align-items: center;
+    min-height: 520px;
+    padding: 116px 0 40px;
+    position: relative;
+    overflow: hidden;
+    background: var(--heading);
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    inset: -2.5%;
+    background: url("../image/about_img/angkor.jpg") center / cover;
+    opacity: 0.25;
+    mix-blend-mode: luminosity;
+}
+
+.about-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 96px 96px, #00503199 100px, transparent 310px),
+                radial-gradient(circle at right 296px bottom 256px, #064e4680 160px, transparent 370px);
+}
+
+.hero-content, .technology, .story-grid, .comparison {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.hero-content, .technology, .comparison {
+    align-items: center;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content > div, .features {
+    grid-column: span 8;
+}
+
+.about-hero .mission-label {
+    width: fit-content;
+    background: #d3e7df33;
+    border-radius: 20px;
+    padding: 4px 16px;
+    color: #ffdea7;
+}
+
+.mission-label .icon {
+    font-variation-settings: "FILL" 1;
+}
+
+.label .icon, .hero-links .icon, .checks li::before, .review .icon {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.about-hero h1 {
+    margin: 16px 0;
+    color: white;
+    max-width: 768px;
+}
+
+.hero-content > div > p, .business p {
+    max-width: 672px;
+    color: #95d2c7;
+    font-size: 18px;
+}
+
+.hero-links, .legend, .business .checks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.hero-links {
+    margin-top: 24px;
+}
+
+.about-page .btn {
+    padding: 16px 24px;
+    border: 0;
+    gap: 4px;
+}
+
+.about-page .btn-accent {
+    color: #715000;
+    box-shadow: 0 4px 6px #0002;
+}
+
+.commission {
+    grid-column: span 4;
+    margin-left: -24px;
+    padding: 24px;
+    border-radius: 12px;
+    background: #fffffff2;
+    box-shadow: 0 20px 25px #0002;
+}
+
+.commission .label {
+    justify-content: space-between;
+    letter-spacing: 0.025em;
+    font-weight: 700;
+}
+
+.commission .icon, .problem .note .icon {
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--heading);
+}
+
+.commission p:first-of-type {
+    margin: 24px 0 16px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.commission strong {
+    color: var(--heading);
+    line-height: 1;
+}
+
+.commission::after {
+    content: "";
+    display: block;
+    margin-top: 16px;
+    height: 6px;
+    background: var(--accent);
+    border-radius: 6px;
+}
+
+.story, .impact, .technology, .team {
+    padding-block: 40px;
+    scroll-margin-top: 76px;
+}
+
+.story > .label, .team .label {
+    letter-spacing: 0.1em;
+}
+
+.story > .label::after {
+    content: "";
+    width: 48px;
+    height: 1px;
+    background: var(--accent);
+}
+
+.story h2, .team h2 {
+    margin: 4px 0 0;
+}
+
+.story-grid, .members {
+    margin-top: 40px;
+}
+
+.panel {
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 1px 2px #0001;
+}
+
+.story-grid > article, .features article, .members article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 40px;
+}
+
+.statement, .chart {
+    grid-column: span 7;
+}
+
+.statement {
+    position: relative;
+    overflow: hidden;
+    background: var(--surface-soft);
+}
+
+.statement .label {
+    color: var(--primary);
+}
+
+.statement blockquote {
+    font: 600 24px/33px var(--font-heading);
+    letter-spacing: -0.015em;
+    color: var(--heading);
+    margin: 8px 0 16px;
+}
+
+.quote {
+    position: absolute;
+    bottom: -24px;
+    right: -24px;
+    color: #d3e7df99;
+    font-size: 128px;
+}
+
+.highlight, .note, .checks li, .legend span {
+    display: flex;
+    align-items: center;
+}
+
+.highlight {
+    position: relative;
+    gap: 16px;
+    line-height: 22px;
+    margin-top: auto;
+    z-index: 1;
+}
+
+.highlight strong, .criteria strong {
+    display: block;
+    color: #0e1f1a;
+}
+
+.highlight .icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    color: #715000;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+.problem, .comparison > div:first-child {
+    grid-column: span 5;
+}
+
+.problem .tile {
+    background: #ffdad6;
+    color: #93000a;
+}
+
+.problem strong, .legend span + span, .chart p span {
+    color: var(--error);
+    font-weight: 600;
+}
+
+.about-page .note {
+    gap: 8px;
+    padding: 8px;
+    margin-top: 8px;
+    color: var(--heading);
+    background: var(--surface-soft);
+    border-radius: 8px;
+}
+
+.problem .note {
+    padding: 16px;
+    background: var(--mint);
+}
+
+.community, .mission, .vision, .technology > div:first-child {
+    grid-column: span 4;
+}
+
+.community {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    height: 320px;
+    padding: 24px;
+    color: #ffdea7;
+    background: linear-gradient(#00362f00, #00362f4d, #00362fe6),
+                url("../image/about_img/community.jpg") center / cover;
+}
+
+.mission {
+    background: var(--primary);
+}
+
+.mission .tile {
+    background: #d3e7df33;
+    color: #ffdea7;
+}
+
+.mission h3, .community h3, .business h2 {
+    color: white;
+}
+
+.mission p, .business .checks {
+    color: var(--muted);
+}
+
+.mission .checks {
+    display: grid;
+    gap: 4px;
+    color: #95d2c7;
+    margin-top: auto;
+    padding-top: 8px;
+}
+
+.checks li::before {
+    content: "check_circle";
+    color: var(--accent);
+    margin-right: 4px;
+}
+
+.vision .tile {
+    color: var(--gold);
+}
+
+.impact {
+    background: var(--surface-soft);
+}
+
+.comparison {
+    padding: 40px;
+    gap: 40px;
+    box-shadow: 0 4px 6px #0002;
+}
+
+.legend {
+    margin-top: 12px;
+    color: var(--heading);
+}
+
+.legend span::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--primary);
+    margin-right: 4px;
+}
+
+.legend span + span::before, .bar span + span {
+    background: var(--error);
+}
+
+.chart {
+    display: grid;
+    gap: 24px;
+}
+
+.chart p, .members h3, .focus, .team-heading, .standards summary, .business {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.chart p {
+    line-height: 22px;
+}
+
+.chart p span {
+    text-align: right;
+}
+
+.bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 4px 0;
+    background: var(--primary);
+    color: white;
+    height: 32px;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.bar span {
+    width: 78%;
+    background: #426e67;
+    line-height: 32px;
+}
+
+.bar span + span {
+    width: 22%;
+}
+
+.chart small {
+    display: block;
+    font-weight: 400;
+    letter-spacing: normal;
+}
+
+.direct p, .direct small {
+    color: var(--heading);
+    font-weight: 600;
+}
+
+.direct p, .direct p span {
+    font-weight: bold;
+}
+
+.direct p span, .members small, .role, .features small {
+    color: var(--gold);
+}
+
+.technology > div > p, .business p {
+    font-size: 16px;
+}
+
+.technology .highlight {
+    padding: 16px;
+    margin-top: 16px;
+}
+
+.score {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    flex-shrink: 0;
+    border: 6px solid var(--primary);
+    border-radius: 50%;
+    color: var(--heading);
+    font: bold 14px var(--font-heading);
+    transform: rotate(-90deg);
+}
+
+.features, .criteria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.features article {
+    padding: 24px;
+}
+
+.features small {
+    margin-top: auto;
+    padding-top: 4px;
+}
+
+.team-heading {
+    align-items: end;
+}
+
+.team-heading p {
+    max-width: 448px;
+    line-height: 22px;
+}
+
+.members {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.members article {
+    padding: 16px;
+    gap: 0;
+}
+
+.members figure {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.members img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.members figcaption {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 2px 8px;
+    background: #00362fcc;
+    color: white;
+    border-radius: 12px;
+}
+
+.members .role {
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    line-height: 20px;
+    margin: 4px 0 8px;
+}
+
+.members .role + p {
+    margin-bottom: 16px;
+}
+
+.focus {
+    padding: 16px 8px 8px;
+    margin-top: auto;
+    background: var(--surface-soft);
+    border-radius: 8px;
+}
+
+.focus strong {
+    color: var(--heading);
+    text-align: right;
+}
+
+.standards, .business {
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.standards {
+    background: var(--mint);
+}
+
+.standards summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.standards summary::-webkit-details-marker {
+    display: none;
+}
+
+.standards .highlight {
+    margin: 0;
+}
+
+.standards .highlight .icon {
+    color: white;
+    background: var(--heading);
+    border-radius: 12px;
+}
+
+.standards .highlight strong {
+    color: var(--heading);
+}
+
+.review {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-shrink: 0;
+    padding: 8px 16px;
+    background: white;
+    color: var(--heading);
+    border-radius: 8px;
+    box-shadow: 0 1px 2px #0001;
+}
+
+.review span:nth-child(2), .standards[open] .review span:first-child {
+    display: none;
+}
+
+.standards[open] .review span:nth-child(2) {
+    display: inline;
+}
+
+.standards[open] .review .icon {
+    transform: rotate(180deg);
+}
+
+.criteria {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #bfc9c566;
+}
+
+.criteria p {
+    padding: 16px;
+    border-radius: 8px;
+    background: white;
+    line-height: 22px;
+}
+
+.criteria strong {
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: var(--heading);
+}
+
+.business {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    margin-block: 40px 80px;
+    background: linear-gradient(to bottom right, var(--primary), var(--heading), #003720);
+    box-shadow: 0 20px 25px #0002;
+}
+
+.business::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 33.33%;
+    transform: skewX(-12deg);
+    background: radial-gradient(circle at 60% 80%, #fec24a33, transparent 45%), #fec24a1a;
+    z-index: -1;
+}
+
+.business .label {
+    color: #ffdea7;
+}
+
+.business .checks {
+    margin-top: 12px;
+}
+
+.business .checks li::before {
+    content: "check";
+}
+
+.business .btn {
+    padding-inline: 40px;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.about-page .footer {
+    padding: 40px 0;
+    border-top: 1px solid var(--heading);
+    box-shadow: none;
+    line-height: 22px;
+}
+
+.footer-content {
+    grid-template-columns: repeat(4, 1fr);
+    margin-bottom: 40px;
+}
+
+.footer-content .brand {
+    color: white;
+}
+
+.footer-brand img {
+    filter: brightness(0) invert(1);
+}
+
+.footer-content h3 {
+    margin-bottom: 12px;
+}
+
+.footer-content li, .footer-contact p {
+    margin-bottom: 4px;
+}
+
+.footer-content a, .footer-content p, .copyright p, .copyright .footer-legal {
+    color: var(--muted);
+}
+
+.footer-brand p:first-of-type {
+    margin: 16px 0 20px;
+    color: var(--muted);
+    line-height: 1.625;
+}
+
+.footer-brand .label {
+    color: #f8bd45;
+    gap: 8px;
+    letter-spacing: 0.025em;
+}
+
+.footer-brand .icon {
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.footer-contact p {
+    line-height: 22px;
+}
+
+.footer-notice {
+    padding: 8px;
+    margin-top: 8px;
+    background: var(--heading);
+}
+
+.footer-notice h4, .footer-notice p {
+    font-size: 12px;
+    line-height: 16px;
+    margin: 0;
+}
+
+.footer-notice h4 {
+    color: #ffdea7;
+    margin-bottom: 2px;
+}
+
+.copyright {
+    padding-top: 16px;
+    border-top: 1px solid #bfc9c54d;
+    gap: 16px;
+    align-items: center;
+}
+
+.copyright p {
+    margin: 0;
+}
+
+.copyright .footer-legal {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    gap: 16px;
+}
+
+@media (max-width: 1100px) {
+    .story-grid > article, .comparison {
+        padding: 24px;
+    }
+
+    .features article {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 1023px) {
+    .hero-content, .technology, .comparison {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content > div, .commission, .technology > div:first-child,
+    .features, .comparison > div:first-child, .chart {
+        grid-column: auto;
+    }
+
+    .commission {
+        margin-left: 0;
+    }
+
+    .members, .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .business, .team-heading {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .business {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 900px) {
+    .about-page .container {
+        width: calc(100% - 32px);
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 16px;
+        box-shadow: var(--shadow-md);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+
+    .nav-links a {
+        padding: 12px 16px;
+    }
+
+    .explore-btn {
+        display: block;
+    }
+
+    .menu-icon, #menu-toggle:checked + .nav-links {
+        display: flex;
+    }
+
+    .menu-icon {
+        padding: 4px;
+        color: var(--heading);
+        cursor: pointer;
+    }
+
+    #menu-toggle {
+        display: block;
+        position: absolute;
+        right: 16px;
+        width: 32px;
+        height: 32px;
+        opacity: 0;
+        cursor: pointer;
+    }
+
+    #menu-toggle:focus-visible ~ .nav-actions .menu-icon {
+        outline: 2px solid var(--primary);
+    }
+
+    .story-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .statement, .problem, .community {
+        grid-column: 1 / -1;
+    }
+
+    .mission, .vision {
+        grid-column: auto;
+    }
+
+    .statement .highlight {
+        margin-top: 24px;
+    }
+
+    .standards, .business {
+        padding: 24px;
+    }
+
+    .standards summary, .copyright {
+        flex-direction: column;
+    }
+
+    .standards summary {
+        align-items: start;
+    }
+
+    .copyright .footer-legal {
+        margin-inline: auto;
+    }
+}
+
+@media (max-width: 639px) {
+    .explore-btn {
+        display: none;
+    }
+
+    .about-page h1 {
+        font-size: 36px;
+        line-height: 44px;
+    }
+
+    .about-page h2:not(.label) {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .hero-content > div > p {
+        font-size: 16px;
+    }
+
+    .hero-links, .legend, .business .checks, .nav-actions {
+        gap: 8px;
+    }
+
+    .hero-links .btn, .business .btn {
+        width: 100%;
+        padding-inline: 16px;
+    }
+
+    .story-grid, .members, .footer-content, .features, .criteria {
+        grid-template-columns: 1fr;
+    }
+
+    .story-grid > article, .comparison, .business, .standards, .commission {
+        padding: 20px;
+    }
+
+    .chart p {
+        font-size: 12px;
+        gap: 8px;
+    }
+
+    .bar, .mission-label.label {
+        font-size: 10px;
+    }
+
+    .review {
+        padding-inline: 8px;
+    }
+
+    .copyright, .footer-legal {
+        text-align: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
